@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798666831" alt="Pokédex - Omanyte" width="260" /><br/>
-  <strong>#138 - Omanyte</strong><br/>
-  <sub>Tipo: ROCK / WATER</sub>
+  <img src="./pokedex-atual.gif?v=1798669542" alt="Pokédex - Ekans" width="260" /><br/>
+  <strong>#023 - Ekans</strong><br/>
+  <sub>Tipo: POISON</sub>
 </p>
 <!-- POKEDEX:END -->
