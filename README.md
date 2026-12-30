@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798639081" alt="Pokédex - Rattata" width="260" /><br/>
-  <strong>#019 - Rattata</strong><br/>
-  <sub>Tipo: NORMAL</sub>
+  <img src="./pokedex-atual.gif?v=1798639344" alt="Pokédex - Clefairy" width="260" /><br/>
+  <strong>#035 - Clefairy</strong><br/>
+  <sub>Tipo: FAIRY</sub>
 </p>
 <!-- POKEDEX:END -->
