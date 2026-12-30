@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798639728" alt="Pokédex - Zapdos" width="260" /><br/>
-  <strong>#145 - Zapdos</strong><br/>
-  <sub>Tipo: ELECTRIC / FLYING</sub>
+  <img src="./pokedex-atual.gif?v=1798641510" alt="Pokédex - Raticate" width="260" /><br/>
+  <strong>#020 - Raticate</strong><br/>
+  <sub>Tipo: NORMAL</sub>
 </p>
 <!-- POKEDEX:END -->
