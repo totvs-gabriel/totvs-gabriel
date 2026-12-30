@@ -2,9 +2,8 @@ name: Atualizar Pokédex
 
 on:
   schedule:
-    # Menor intervalo permitido pelo GitHub (a cada 5 minutos)
     - cron: '*/5 * * * *'
-  workflow_dispatch: # Permite rodar manualmente
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -19,31 +18,38 @@ jobs:
       - name: Buscar Pokémon na PokéAPI e atualizar README
         run: |
           node -e '
-          const fs = require("fs");
+            const fs = require("fs");
 
-          async function run() {
-            const id = Math.floor(Math.random() * 151) + 1; // 1ª geração (1 a 151)
-            const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${id}`);
-            const data = await res.json();
+            async function run() {
+              const id = Math.floor(Math.random() * 151) + 1;
+              const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${id}`);
+              const data = await res.json();
 
-            const nome = data.name.charAt(0).toUpperCase() + data.name.slice(1);
-            const tipos = data.types.map(t => t.type.name.toUpperCase()).join(" / ");
-            const sprite = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/${id}.gif`;
+              const nome = data.name.charAt(0).toUpperCase() + data.name.slice(1);
+              const tipos = data.types.map(t => t.type.name.toUpperCase()).join(" / ");
+              const sprite =
+                data.sprites?.versions?.["generation-v"]?.["black-white"]?.animated?.front_default ||
+                data.sprites?.front_default;
 
-            const bloco = `<!-- POKEDEX:START -->
-<p align="center">
-  <img src="${sprite}" alt="${nome}" height="96" /><br/>
-  <strong>#${String(id).padStart(3, "0")} - ${nome}</strong><br/>
-  <sub>Tipo: ${tipos}</sub>
-</p>
-<!-- POKEDEX:END -->`;
+              const bloco = [
+                "<!-- POKEDEX:START -->",
+                "<p align=\"center\">",
+                `  <img src="${sprite}" alt="${nome}" height="96" /><br/>`,
+                `  <strong>#${String(id).padStart(3, "0")} - ${nome}</strong><br/>`,
+                `  <sub>Tipo: ${tipos}</sub>`,
+                "</p>",
+                "<!-- POKEDEX:END -->"
+              ].join("\n");
 
-            const readme = fs.readFileSync("README.md", "utf8");
-            const atualizado = readme.replace(/<!-- POKEDEX:START -->[\s\S]*?<!-- POKEDEX:END -->/, bloco);
-            fs.writeFileSync("README.md", atualizado);
-          }
+              const readme = fs.readFileSync("README.md", "utf8");
+              const atualizado = readme.replace(/<!-- POKEDEX:START -->[\s\S]*?<!-- POKEDEX:END -->/, bloco);
+              fs.writeFileSync("README.md", atualizado);
+            }
 
-          run();
+            run().catch(err => {
+              console.error(err);
+              process.exit(1);
+            });
           '
 
       - name: Salvar alteração
