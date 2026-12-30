@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./guts.gif" alt="Gengar vs Nidorino" width="100%" />
+  <img src="./gengar-nidorino.gif" alt="Gengar vs Nidorino" width="100%" />
 </p>
 
 <h1 align="center">Olá, eu sou o Gabriel Fernandes 👋</h1>
@@ -28,12 +28,17 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
   <img src="https://img.shields.io/badge/REST%20API-009688?style=for-the-badge&logoColor=white" alt="REST API" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+**Também tenho experiência:**
+
+<p align="left">
   <img src="https://img.shields.io/badge/TOTVS%20RM-00A8E8?style=for-the-badge&logoColor=white" alt="TOTVS RM" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="Vue.js" />
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </p>
 
 ---
@@ -45,3 +50,13 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
+
+---
+
+### 🔴 Pokédex do Perfil
+
+<!-- POKEDEX:START -->
+<p align="center">
+  <em>Carregando Pokémon...</em>
+</p>
+<!-- POKEDEX:END -->
