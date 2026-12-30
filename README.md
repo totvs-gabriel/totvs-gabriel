@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798651758" alt="Pokédex - Flareon" width="260" /><br/>
-  <strong>#136 - Flareon</strong><br/>
-  <sub>Tipo: FIRE</sub>
+  <img src="./pokedex-atual.gif?v=1798654363" alt="Pokédex - Cloyster" width="260" /><br/>
+  <strong>#091 - Cloyster</strong><br/>
+  <sub>Tipo: WATER / ICE</sub>
 </p>
 <!-- POKEDEX:END -->
