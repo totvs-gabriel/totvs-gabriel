@@ -15,47 +15,21 @@ jobs:
       - name: Baixar repositório
         uses: actions/checkout@v4
 
-      - name: Buscar Pokémon na PokéAPI e atualizar README
-        run: |
-          node -e '
-            const fs = require("fs");
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
 
-            async function run() {
-              const id = Math.floor(Math.random() * 151) + 1;
-              const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${id}`);
-              const data = await res.json();
+      - name: Instalar bibliotecas
+        run: pip install pillow requests
 
-              const nome = data.name.charAt(0).toUpperCase() + data.name.slice(1);
-              const tipos = data.types.map(t => t.type.name.toUpperCase()).join(" / ");
-              const sprite =
-                data.sprites?.versions?.["generation-v"]?.["black-white"]?.animated?.front_default ||
-                data.sprites?.front_default;
-
-              const bloco = [
-                "<!-- POKEDEX:START -->",
-                "<p align=\"center\">",
-                `  <img src="${sprite}" alt="${nome}" height="96" /><br/>`,
-                `  <strong>#${String(id).padStart(3, "0")} - ${nome}</strong><br/>`,
-                `  <sub>Tipo: ${tipos}</sub>`,
-                "</p>",
-                "<!-- POKEDEX:END -->"
-              ].join("\n");
-
-              const readme = fs.readFileSync("README.md", "utf8");
-              const atualizado = readme.replace(/<!-- POKEDEX:START -->[\s\S]*?<!-- POKEDEX:END -->/, bloco);
-              fs.writeFileSync("README.md", atualizado);
-            }
-
-            run().catch(err => {
-              console.error(err);
-              process.exit(1);
-            });
-          '
+      - name: Gerar GIF da Pokédex e atualizar README
+        run: python .github/scripts/gerar_pokedex.py
 
       - name: Salvar alteração
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add README.md
+          git add README.md pokedex-atual.gif
           git commit -m "🔴 Pokédex atualizada" || exit 0
           git push
