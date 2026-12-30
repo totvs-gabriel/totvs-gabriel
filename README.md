@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./gengar-nidorino.gif" alt="Gengar vs Nidorino" width="100%" />
+  <img src="./guts.gif" alt="Gengar vs Nidorino" width="100%" />
 </p>
 
 <h1 align="center">Olá, eu sou o Gabriel Fernandes 👋</h1>
