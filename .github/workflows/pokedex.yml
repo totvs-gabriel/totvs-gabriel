@@ -1,0 +1,55 @@
+name: Atualizar Pokédex
+
+on:
+  schedule:
+    # Menor intervalo permitido pelo GitHub (a cada 5 minutos)
+    - cron: '*/5 * * * *'
+  workflow_dispatch: # Permite rodar manualmente
+
+permissions:
+  contents: write
+
+jobs:
+  update-pokedex:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Buscar Pokémon na PokéAPI e atualizar README
+        run: |
+          node -e '
+          const fs = require("fs");
+
+          async function run() {
+            const id = Math.floor(Math.random() * 151) + 1; // 1ª geração (1 a 151)
+            const res = await fetch(`https://pokeapi.co/api/v2/pokemon/${id}`);
+            const data = await res.json();
+
+            const nome = data.name.charAt(0).toUpperCase() + data.name.slice(1);
+            const tipos = data.types.map(t => t.type.name.toUpperCase()).join(" / ");
+            const sprite = `https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/${id}.gif`;
+
+            const bloco = `<!-- POKEDEX:START -->
+<p align="center">
+  <img src="${sprite}" alt="${nome}" height="96" /><br/>
+  <strong>#${String(id).padStart(3, "0")} - ${nome}</strong><br/>
+  <sub>Tipo: ${tipos}</sub>
+</p>
+<!-- POKEDEX:END -->`;
+
+            const readme = fs.readFileSync("README.md", "utf8");
+            const atualizado = readme.replace(/<!-- POKEDEX:START -->[\s\S]*?<!-- POKEDEX:END -->/, bloco);
+            fs.writeFileSync("README.md", atualizado);
+          }
+
+          run();
+          '
+
+      - name: Salvar alteração
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "🔴 Pokédex atualizada" || exit 0
+          git push
