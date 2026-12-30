@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798669542" alt="Pokédex - Ekans" width="260" /><br/>
-  <strong>#023 - Ekans</strong><br/>
-  <sub>Tipo: POISON</sub>
+  <img src="./pokedex-atual.gif?v=1798672230" alt="Pokédex - Dewgong" width="260" /><br/>
+  <strong>#087 - Dewgong</strong><br/>
+  <sub>Tipo: WATER / ICE</sub>
 </p>
 <!-- POKEDEX:END -->
