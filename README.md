@@ -1,3 +1,39 @@
 <p align="center">
-  <img src="./d9s54q8t2uqg1.gif" alt="Gengar vs Nidorino" width="400" />
+  <img src="./d9s54q8t2uqg1.gif" alt="Gengar vs Nidorino" width="100%" />
+</p>
+
+<h1 align="center">Olá, eu sou o Gabriel Fernandes 👋</h1>
+
+<p align="center">
+  <strong>Desenvolvedor TOTVS Fluig</strong> | Automação de Processos, Integrações e Soluções Corporativas
+</p>
+
+---
+
+### 👨‍💻 Sobre mim
+
+Sou desenvolvedor especializado na plataforma **TOTVS Fluig**, atuando de ponta a ponta em tudo o que o ecossistema oferece — desde a modelagem de processos (BPM), desenvolvimento de formulários customizados, datasets e widgets, até integrações complexas e sustentação do ambiente.
+
+Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolvimento, banco de dados e infraestrutura.
+
+---
+
+### 🛠️ Tecnologias e Ferramentas
+
+<p align="left">
+  <img src="https://img.shields.io/badge/TOTVS%20Fluig-00A8E8?style=for-the-badge&logoColor=white" alt="TOTVS Fluig" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
+
+---
+
+### 📫 Onde me encontrar
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/gabriel-fernandes-2b8554310/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
 </p>
