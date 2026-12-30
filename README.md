@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798664317" alt="Pokédex - Machop" width="260" /><br/>
-  <strong>#066 - Machop</strong><br/>
-  <sub>Tipo: FIGHTING</sub>
+  <img src="./pokedex-atual.gif?v=1798666831" alt="Pokédex - Omanyte" width="260" /><br/>
+  <strong>#138 - Omanyte</strong><br/>
+  <sub>Tipo: ROCK / WATER</sub>
 </p>
 <!-- POKEDEX:END -->
