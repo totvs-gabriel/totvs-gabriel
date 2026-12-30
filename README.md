@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798642206" alt="Pokédex - Seaking" width="260" /><br/>
-  <strong>#119 - Seaking</strong><br/>
-  <sub>Tipo: WATER</sub>
+  <img src="./pokedex-atual.gif?v=1798645769" alt="Pokédex - Venonat" width="260" /><br/>
+  <strong>#048 - Venonat</strong><br/>
+  <sub>Tipo: BUG / POISON</sub>
 </p>
 <!-- POKEDEX:END -->
