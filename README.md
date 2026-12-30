@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798639344" alt="Pokédex - Clefairy" width="260" /><br/>
-  <strong>#035 - Clefairy</strong><br/>
-  <sub>Tipo: FAIRY</sub>
+  <img src="./pokedex-atual.gif?v=1798639728" alt="Pokédex - Zapdos" width="260" /><br/>
+  <strong>#145 - Zapdos</strong><br/>
+  <sub>Tipo: ELECTRIC / FLYING</sub>
 </p>
 <!-- POKEDEX:END -->
