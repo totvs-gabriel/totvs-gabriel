@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/66.gif" alt="Machop" height="96" /><br/>
-  <strong>#066 - Machop</strong><br/>
-  <sub>Tipo: FIGHTING</sub>
+  <img src="./pokedex-atual.gif?v=1798639081" alt="Pokédex - Rattata" width="260" /><br/>
+  <strong>#019 - Rattata</strong><br/>
+  <sub>Tipo: NORMAL</sub>
 </p>
 <!-- POKEDEX:END -->
