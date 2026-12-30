@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798658024" alt="Pokédex - Flareon" width="260" /><br/>
-  <strong>#136 - Flareon</strong><br/>
-  <sub>Tipo: FIRE</sub>
+  <img src="./pokedex-atual.gif?v=1798661002" alt="Pokédex - Mewtwo" width="260" /><br/>
+  <strong>#150 - Mewtwo</strong><br/>
+  <sub>Tipo: PSYCHIC</sub>
 </p>
 <!-- POKEDEX:END -->
