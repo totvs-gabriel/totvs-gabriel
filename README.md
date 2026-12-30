@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798641667" alt="Pokédex - Kabuto" width="260" /><br/>
-  <strong>#140 - Kabuto</strong><br/>
-  <sub>Tipo: ROCK / WATER</sub>
+  <img src="./pokedex-atual.gif?v=1798642206" alt="Pokédex - Seaking" width="260" /><br/>
+  <strong>#119 - Seaking</strong><br/>
+  <sub>Tipo: WATER</sub>
 </p>
 <!-- POKEDEX:END -->
