@@ -57,6 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <em>Carregando Pokémon...</em>
+  <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/66.gif" alt="Machop" height="96" /><br/>
+  <strong>#066 - Machop</strong><br/>
+  <sub>Tipo: FIGHTING</sub>
 </p>
 <!-- POKEDEX:END -->
