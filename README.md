@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798685496" alt="Pokédex - Dragonair" width="260" /><br/>
-  <strong>#148 - Dragonair</strong><br/>
-  <sub>Tipo: DRAGON</sub>
+  <img src="./pokedex-atual.gif?v=1798689094" alt="Pokédex - Jolteon" width="260" /><br/>
+  <strong>#135 - Jolteon</strong><br/>
+  <sub>Tipo: ELECTRIC</sub>
 </p>
 <!-- POKEDEX:END -->
