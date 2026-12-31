@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798674710" alt="Pokédex - Ivysaur" width="260" /><br/>
-  <strong>#002 - Ivysaur</strong><br/>
+  <img src="./pokedex-atual.gif?v=1798678476" alt="Pokédex - Victreebel" width="260" /><br/>
+  <strong>#071 - Victreebel</strong><br/>
   <sub>Tipo: GRASS / POISON</sub>
 </p>
 <!-- POKEDEX:END -->
