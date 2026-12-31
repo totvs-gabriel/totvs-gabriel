@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798723279" alt="Pokédex - Dodrio" width="260" /><br/>
-  <strong>#085 - Dodrio</strong><br/>
-  <sub>Tipo: NORMAL / FLYING</sub>
+  <img src="./pokedex-atual.gif?v=1798727173" alt="Pokédex - Magnemite" width="260" /><br/>
+  <strong>#081 - Magnemite</strong><br/>
+  <sub>Tipo: ELECTRIC / STEEL</sub>
 </p>
 <!-- POKEDEX:END -->
