@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798682244" alt="Pokédex - Articuno" width="260" /><br/>
-  <strong>#144 - Articuno</strong><br/>
-  <sub>Tipo: ICE / FLYING</sub>
+  <img src="./pokedex-atual.gif?v=1798685496" alt="Pokédex - Dragonair" width="260" /><br/>
+  <strong>#148 - Dragonair</strong><br/>
+  <sub>Tipo: DRAGON</sub>
 </p>
 <!-- POKEDEX:END -->
