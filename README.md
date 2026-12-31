@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798757680" alt="Pokédex - Lickitung" width="260" /><br/>
-  <strong>#108 - Lickitung</strong><br/>
-  <sub>Tipo: NORMAL</sub>
+  <img src="./pokedex-atual.gif?v=1798760108" alt="Pokédex - Machop" width="260" /><br/>
+  <strong>#066 - Machop</strong><br/>
+  <sub>Tipo: FIGHTING</sub>
 </p>
 <!-- POKEDEX:END -->
