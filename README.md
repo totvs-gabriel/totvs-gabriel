@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798712528" alt="Pokédex - Chansey" width="260" /><br/>
-  <strong>#113 - Chansey</strong><br/>
-  <sub>Tipo: NORMAL</sub>
+  <img src="./pokedex-atual.gif?v=1798715900" alt="Pokédex - Poliwhirl" width="260" /><br/>
+  <strong>#061 - Poliwhirl</strong><br/>
+  <sub>Tipo: WATER</sub>
 </p>
 <!-- POKEDEX:END -->
