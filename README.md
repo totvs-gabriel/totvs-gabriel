@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798700698" alt="Pokédex - Chansey" width="260" /><br/>
-  <strong>#113 - Chansey</strong><br/>
-  <sub>Tipo: NORMAL</sub>
+  <img src="./pokedex-atual.gif?v=1798705313" alt="Pokédex - Golbat" width="260" /><br/>
+  <strong>#042 - Golbat</strong><br/>
+  <sub>Tipo: POISON / FLYING</sub>
 </p>
 <!-- POKEDEX:END -->
