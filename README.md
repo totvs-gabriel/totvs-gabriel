@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798737601" alt="Pokédex - Mewtwo" width="260" /><br/>
-  <strong>#150 - Mewtwo</strong><br/>
-  <sub>Tipo: PSYCHIC</sub>
+  <img src="./pokedex-atual.gif?v=1798740782" alt="Pokédex - Rhyhorn" width="260" /><br/>
+  <strong>#111 - Rhyhorn</strong><br/>
+  <sub>Tipo: GROUND / ROCK</sub>
 </p>
 <!-- POKEDEX:END -->
