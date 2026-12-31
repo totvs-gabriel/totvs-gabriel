@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798734067" alt="Pokédex - Lapras" width="260" /><br/>
-  <strong>#131 - Lapras</strong><br/>
-  <sub>Tipo: WATER / ICE</sub>
+  <img src="./pokedex-atual.gif?v=1798737601" alt="Pokédex - Mewtwo" width="260" /><br/>
+  <strong>#150 - Mewtwo</strong><br/>
+  <sub>Tipo: PSYCHIC</sub>
 </p>
 <!-- POKEDEX:END -->
