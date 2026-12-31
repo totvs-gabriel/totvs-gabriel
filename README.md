@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798719298" alt="Pokédex - Porygon" width="260" /><br/>
-  <strong>#137 - Porygon</strong><br/>
-  <sub>Tipo: NORMAL</sub>
+  <img src="./pokedex-atual.gif?v=1798723279" alt="Pokédex - Dodrio" width="260" /><br/>
+  <strong>#085 - Dodrio</strong><br/>
+  <sub>Tipo: NORMAL / FLYING</sub>
 </p>
 <!-- POKEDEX:END -->
