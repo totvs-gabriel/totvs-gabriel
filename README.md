@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798749542" alt="Pokédex - Parasect" width="260" /><br/>
-  <strong>#047 - Parasect</strong><br/>
-  <sub>Tipo: BUG / GRASS</sub>
+  <img src="./pokedex-atual.gif?v=1798752174" alt="Pokédex - Kingler" width="260" /><br/>
+  <strong>#099 - Kingler</strong><br/>
+  <sub>Tipo: WATER</sub>
 </p>
 <!-- POKEDEX:END -->
