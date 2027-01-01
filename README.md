@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798813480" alt="Pokédex - Krabby" width="260" /><br/>
-  <strong>#098 - Krabby</strong><br/>
-  <sub>Tipo: WATER</sub>
+  <img src="./pokedex-atual.gif?v=1798817039" alt="Pokédex - Nidoqueen" width="260" /><br/>
+  <strong>#031 - Nidoqueen</strong><br/>
+  <sub>Tipo: POISON / GROUND</sub>
 </p>
 <!-- POKEDEX:END -->
