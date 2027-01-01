@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798825987" alt="Pokédex - Kakuna" width="260" /><br/>
-  <strong>#014 - Kakuna</strong><br/>
-  <sub>Tipo: BUG / POISON</sub>
+  <img src="./pokedex-atual.gif?v=1798829127" alt="Pokédex - Hitmonchan" width="260" /><br/>
+  <strong>#107 - Hitmonchan</strong><br/>
+  <sub>Tipo: FIGHTING</sub>
 </p>
 <!-- POKEDEX:END -->
