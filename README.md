@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798782120" alt="Pokédex - Raticate" width="260" /><br/>
-  <strong>#020 - Raticate</strong><br/>
-  <sub>Tipo: NORMAL</sub>
+  <img src="./pokedex-atual.gif?v=1798785731" alt="Pokédex - Blastoise" width="260" /><br/>
+  <strong>#009 - Blastoise</strong><br/>
+  <sub>Tipo: WATER</sub>
 </p>
 <!-- POKEDEX:END -->
