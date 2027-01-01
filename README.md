@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798771112" alt="Pokédex - Geodude" width="260" /><br/>
-  <strong>#074 - Geodude</strong><br/>
-  <sub>Tipo: ROCK / GROUND</sub>
+  <img src="./pokedex-atual.gif?v=1798774745" alt="Pokédex - Pikachu" width="260" /><br/>
+  <strong>#025 - Pikachu</strong><br/>
+  <sub>Tipo: ELECTRIC</sub>
 </p>
 <!-- POKEDEX:END -->
