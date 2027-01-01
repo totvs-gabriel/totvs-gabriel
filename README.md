@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798837060" alt="Pokédex - Seaking" width="260" /><br/>
-  <strong>#119 - Seaking</strong><br/>
-  <sub>Tipo: WATER</sub>
+  <img src="./pokedex-atual.gif?v=1798839342" alt="Pokédex - Caterpie" width="260" /><br/>
+  <strong>#010 - Caterpie</strong><br/>
+  <sub>Tipo: BUG</sub>
 </p>
 <!-- POKEDEX:END -->
