@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798805880" alt="Pokédex - Machop" width="260" /><br/>
-  <strong>#066 - Machop</strong><br/>
-  <sub>Tipo: FIGHTING</sub>
+  <img src="./pokedex-atual.gif?v=1798809839" alt="Pokédex - Squirtle" width="260" /><br/>
+  <strong>#007 - Squirtle</strong><br/>
+  <sub>Tipo: WATER</sub>
 </p>
 <!-- POKEDEX:END -->
