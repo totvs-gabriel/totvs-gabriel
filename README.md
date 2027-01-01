@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798762781" alt="Pokédex - Blastoise" width="260" /><br/>
-  <strong>#009 - Blastoise</strong><br/>
-  <sub>Tipo: WATER</sub>
+  <img src="./pokedex-atual.gif?v=1798767987" alt="Pokédex - Vileplume" width="260" /><br/>
+  <strong>#045 - Vileplume</strong><br/>
+  <sub>Tipo: GRASS / POISON</sub>
 </p>
 <!-- POKEDEX:END -->
