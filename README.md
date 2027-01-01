@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798820450" alt="Pokédex - Chansey" width="260" /><br/>
-  <strong>#113 - Chansey</strong><br/>
-  <sub>Tipo: NORMAL</sub>
+  <img src="./pokedex-atual.gif?v=1798823737" alt="Pokédex - Sandslash" width="260" /><br/>
+  <strong>#028 - Sandslash</strong><br/>
+  <sub>Tipo: GROUND</sub>
 </p>
 <!-- POKEDEX:END -->
