@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798829127" alt="Pokédex - Hitmonchan" width="260" /><br/>
-  <strong>#107 - Hitmonchan</strong><br/>
-  <sub>Tipo: FIGHTING</sub>
+  <img src="./pokedex-atual.gif?v=1798831832" alt="Pokédex - Magneton" width="260" /><br/>
+  <strong>#082 - Magneton</strong><br/>
+  <sub>Tipo: ELECTRIC / STEEL</sub>
 </p>
 <!-- POKEDEX:END -->
