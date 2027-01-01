@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798796957" alt="Pokédex - Golbat" width="260" /><br/>
-  <strong>#042 - Golbat</strong><br/>
-  <sub>Tipo: POISON / FLYING</sub>
+  <img src="./pokedex-atual.gif?v=1798800418" alt="Pokédex - Golduck" width="260" /><br/>
+  <strong>#055 - Golduck</strong><br/>
+  <sub>Tipo: WATER</sub>
 </p>
 <!-- POKEDEX:END -->
