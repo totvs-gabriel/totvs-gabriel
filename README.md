@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798834511" alt="Pokédex - Abra" width="260" /><br/>
-  <strong>#063 - Abra</strong><br/>
-  <sub>Tipo: PSYCHIC</sub>
+  <img src="./pokedex-atual.gif?v=1798837060" alt="Pokédex - Seaking" width="260" /><br/>
+  <strong>#119 - Seaking</strong><br/>
+  <sub>Tipo: WATER</sub>
 </p>
 <!-- POKEDEX:END -->
