@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798793482" alt="Pokédex - Magmar" width="260" /><br/>
-  <strong>#126 - Magmar</strong><br/>
-  <sub>Tipo: FIRE</sub>
+  <img src="./pokedex-atual.gif?v=1798796957" alt="Pokédex - Golbat" width="260" /><br/>
+  <strong>#042 - Golbat</strong><br/>
+  <sub>Tipo: POISON / FLYING</sub>
 </p>
 <!-- POKEDEX:END -->
