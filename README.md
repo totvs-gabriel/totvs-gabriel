@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798800418" alt="Pokédex - Golduck" width="260" /><br/>
-  <strong>#055 - Golduck</strong><br/>
-  <sub>Tipo: WATER</sub>
+  <img src="./pokedex-atual.gif?v=1798803021" alt="Pokédex - Scyther" width="260" /><br/>
+  <strong>#123 - Scyther</strong><br/>
+  <sub>Tipo: BUG / FLYING</sub>
 </p>
 <!-- POKEDEX:END -->
