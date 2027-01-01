@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798842003" alt="Pokédex - Koffing" width="260" /><br/>
-  <strong>#109 - Koffing</strong><br/>
-  <sub>Tipo: POISON</sub>
+  <img src="./pokedex-atual.gif?v=1798844784" alt="Pokédex - Onix" width="260" /><br/>
+  <strong>#095 - Onix</strong><br/>
+  <sub>Tipo: ROCK / GROUND</sub>
 </p>
 <!-- POKEDEX:END -->
