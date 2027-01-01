@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798831832" alt="Pokédex - Magneton" width="260" /><br/>
-  <strong>#082 - Magneton</strong><br/>
-  <sub>Tipo: ELECTRIC / STEEL</sub>
+  <img src="./pokedex-atual.gif?v=1798834511" alt="Pokédex - Abra" width="260" /><br/>
+  <strong>#063 - Abra</strong><br/>
+  <sub>Tipo: PSYCHIC</sub>
 </p>
 <!-- POKEDEX:END -->
