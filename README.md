@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798809839" alt="Pokédex - Squirtle" width="260" /><br/>
-  <strong>#007 - Squirtle</strong><br/>
+  <img src="./pokedex-atual.gif?v=1798813480" alt="Pokédex - Krabby" width="260" /><br/>
+  <strong>#098 - Krabby</strong><br/>
   <sub>Tipo: WATER</sub>
 </p>
 <!-- POKEDEX:END -->
