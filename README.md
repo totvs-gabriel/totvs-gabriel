@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798881756" alt="Pokédex - Muk" width="260" /><br/>
-  <strong>#089 - Muk</strong><br/>
-  <sub>Tipo: POISON</sub>
+  <img src="./pokedex-atual.gif?v=1798884554" alt="Pokédex - Wartortle" width="260" /><br/>
+  <strong>#008 - Wartortle</strong><br/>
+  <sub>Tipo: WATER</sub>
 </p>
 <!-- POKEDEX:END -->
