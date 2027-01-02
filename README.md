@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798887097" alt="Pokédex - Nidoran-f" width="260" /><br/>
-  <strong>#029 - Nidoran-f</strong><br/>
-  <sub>Tipo: POISON</sub>
+  <img src="./pokedex-atual.gif?v=1798889474" alt="Pokédex - Fearow" width="260" /><br/>
+  <strong>#022 - Fearow</strong><br/>
+  <sub>Tipo: NORMAL / FLYING</sub>
 </p>
 <!-- POKEDEX:END -->
