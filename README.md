@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798867055" alt="Pokédex - Vileplume" width="260" /><br/>
-  <strong>#045 - Vileplume</strong><br/>
-  <sub>Tipo: GRASS / POISON</sub>
+  <img src="./pokedex-atual.gif?v=1798869612" alt="Pokédex - Flareon" width="260" /><br/>
+  <strong>#136 - Flareon</strong><br/>
+  <sub>Tipo: FIRE</sub>
 </p>
 <!-- POKEDEX:END -->
