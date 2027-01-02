@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798860658" alt="Pokédex - Staryu" width="260" /><br/>
-  <strong>#120 - Staryu</strong><br/>
-  <sub>Tipo: WATER</sub>
+  <img src="./pokedex-atual.gif?v=1798863839" alt="Pokédex - Dragonite" width="260" /><br/>
+  <strong>#149 - Dragonite</strong><br/>
+  <sub>Tipo: DRAGON / FLYING</sub>
 </p>
 <!-- POKEDEX:END -->
