@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798884554" alt="Pokédex - Wartortle" width="260" /><br/>
-  <strong>#008 - Wartortle</strong><br/>
-  <sub>Tipo: WATER</sub>
+  <img src="./pokedex-atual.gif?v=1798887097" alt="Pokédex - Nidoran-f" width="260" /><br/>
+  <strong>#029 - Nidoran-f</strong><br/>
+  <sub>Tipo: POISON</sub>
 </p>
 <!-- POKEDEX:END -->
