@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798863839" alt="Pokédex - Dragonite" width="260" /><br/>
-  <strong>#149 - Dragonite</strong><br/>
-  <sub>Tipo: DRAGON / FLYING</sub>
+  <img src="./pokedex-atual.gif?v=1798867055" alt="Pokédex - Vileplume" width="260" /><br/>
+  <strong>#045 - Vileplume</strong><br/>
+  <sub>Tipo: GRASS / POISON</sub>
 </p>
 <!-- POKEDEX:END -->
