@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798872875" alt="Pokédex - Poliwag" width="260" /><br/>
-  <strong>#060 - Poliwag</strong><br/>
-  <sub>Tipo: WATER</sub>
+  <img src="./pokedex-atual.gif?v=1798876356" alt="Pokédex - Hitmonlee" width="260" /><br/>
+  <strong>#106 - Hitmonlee</strong><br/>
+  <sub>Tipo: FIGHTING</sub>
 </p>
 <!-- POKEDEX:END -->
