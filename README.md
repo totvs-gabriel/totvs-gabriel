@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798876356" alt="Pokédex - Hitmonlee" width="260" /><br/>
-  <strong>#106 - Hitmonlee</strong><br/>
-  <sub>Tipo: FIGHTING</sub>
+  <img src="./pokedex-atual.gif?v=1798879364" alt="Pokédex - Zubat" width="260" /><br/>
+  <strong>#041 - Zubat</strong><br/>
+  <sub>Tipo: POISON / FLYING</sub>
 </p>
 <!-- POKEDEX:END -->
