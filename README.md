@@ -57,8 +57,8 @@ Gosto de resolver problemas reais de negócio unindo boas práticas de desenvolv
 
 <!-- POKEDEX:START -->
 <p align="center">
-  <img src="./pokedex-atual.gif?v=1798879364" alt="Pokédex - Zubat" width="260" /><br/>
-  <strong>#041 - Zubat</strong><br/>
-  <sub>Tipo: POISON / FLYING</sub>
+  <img src="./pokedex-atual.gif?v=1798881756" alt="Pokédex - Muk" width="260" /><br/>
+  <strong>#089 - Muk</strong><br/>
+  <sub>Tipo: POISON</sub>
 </p>
 <!-- POKEDEX:END -->
